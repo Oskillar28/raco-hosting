@@ -14,9 +14,10 @@ A project by **Óscar**, a second-year **SMX** student (Spain's vocational diplo
 ![Docker image](https://img.shields.io/badge/ghcr.io-web%20image-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jellyfin](https://img.shields.io/badge/Jellyfin-streaming-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white)
 ![Minecraft](https://img.shields.io/badge/Minecraft-server-62B47A?style=for-the-badge)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/MAGXTajpk)
 ![Storage available](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FOskillar28%2Fraco-hosting%2Fmain%2Fdocs%2Fcapacidad.json&query=%24.disponible_tb&suffix=%20TB&label=storage%20available&color=e08a00&style=for-the-badge&cacheSeconds=300)
 
-[🌐 Website](https://oskillar28.github.io/raco-hosting/en/) · [💶 Pricing](#-services-and-pricing) · [🏗️ Infrastructure](#️-infrastructure) · [📬 Contact](#-contact)
+[🌐 Website](https://oskillar28.github.io/raco-hosting/en/) · [💶 Pricing](#-services-and-pricing) · [🏗️ Infrastructure](#️-infrastructure) · [💬 Discord](#-discord-community) · [📬 Contact](#-contact)
 
 </div>
 
@@ -165,6 +166,22 @@ docker pull ghcr.io/oskillar28/raco-hosting:latest && docker rm -f raco-web && d
 ```
 
 The image (nginx + the website) is built and published automatically by GitHub Actions every time the website changes.
+
+## 💬 Discord community
+
+Would you rather talk before signing up? Join the Discord server and I'll explain everything in detail.
+
+| | |
+|---|---|
+| 💬 **Live answers** | Ask anything about Jellyfin, Minecraft or storage and I'll answer you personally. |
+| ⛏️ **Minecraft community** | Meet other players, suggest mods and organise games together. |
+| 📢 **News and updates** | Maintenance windows, new services and the date the project goes live. |
+| 🖥️ **Behind the scenes** | The NAS units, RAID 5, the UPS and Docker explained step by step. Great if you study IT too. |
+
+### 👉 [Join the Discord](https://discord.gg/MAGXTajpk)
+
+> [!TIP]
+> For your safety, don't post personal details or passwords in public channels. Use the website form or a private message instead.
 
 ## 📬 Contact
 

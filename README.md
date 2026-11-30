@@ -14,9 +14,10 @@ Proyecto de **Óscar**, alumno de **2º de SMX** (Sistemas Microinformáticos y 
 ![Imagen Docker](https://img.shields.io/badge/ghcr.io-imagen%20web-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jellyfin](https://img.shields.io/badge/Jellyfin-streaming-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white)
 ![Minecraft](https://img.shields.io/badge/Minecraft-servidor-62B47A?style=for-the-badge)
+[![Discord](https://img.shields.io/badge/Discord-%C3%BAnete%20a%20la%20comunidad-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/MAGXTajpk)
 ![Espacio disponible](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FOskillar28%2Fraco-hosting%2Fmain%2Fdocs%2Fcapacidad.json&query=%24.disponible_tb&suffix=%20TB&label=espacio%20disponible&color=e08a00&style=for-the-badge&cacheSeconds=300)
 
-[🌐 Web del servicio](https://oskillar28.github.io/raco-hosting/) · [💶 Tarifas](#-servicios-y-tarifas) · [🏗️ Infraestructura](#️-infraestructura) · [📬 Contacto](#-contacto)
+[🌐 Web del servicio](https://oskillar28.github.io/raco-hosting/) · [💶 Tarifas](#-servicios-y-tarifas) · [🏗️ Infraestructura](#️-infraestructura) · [💬 Discord](#-comunidad-en-discord) · [📬 Contacto](#-contacto)
 
 </div>
 
@@ -165,6 +166,22 @@ docker pull ghcr.io/oskillar28/raco-hosting:latest && docker rm -f raco-web && d
 ```
 
 La imagen (nginx + la web) se construye y publica automáticamente con GitHub Actions cada vez que cambia la web.
+
+## 💬 Comunidad en Discord
+
+¿Prefieres hablar antes de apuntarte? Únete al servidor de Discord y te lo explico todo con calma.
+
+| | |
+|---|---|
+| 💬 **Dudas en directo** | Pregunta lo que quieras sobre Jellyfin, Minecraft o el almacenamiento y te respondo yo personalmente. |
+| ⛏️ **Comunidad Minecraft** | Conoce a otros jugadores, propón mods y organizad partidas juntos. |
+| 📢 **Avisos y novedades** | Mantenimientos, servicios nuevos y la fecha en que el proyecto se ponga en marcha. |
+| 🖥️ **Detrás del montaje** | Los NAS, el RAID 5, el SAI y Docker explicados paso a paso. Ideal si también estudias informática. |
+
+### 👉 [Unirme al Discord](https://discord.gg/MAGXTajpk)
+
+> [!TIP]
+> Por tu seguridad, no publiques datos personales ni contraseñas en los canales públicos. Para eso usa el formulario de la web o un mensaje privado.
 
 ## 📬 Contacto
 
